@@ -8,9 +8,9 @@ import (
 	dryBucket "consumer-service/internal/bucket/dry"
 	liveBucket "consumer-service/internal/bucket/live"
 	httpClient "consumer-service/internal/clients/http"
-	dryHTTP "consumer-service/internal/clients/http/dry"
-	liveHTTP "consumer-service/internal/clients/http/live"
 	"consumer-service/internal/core"
+	dryHTTP "consumer-service/internal/http/dry"
+	liveHTTP "consumer-service/internal/http/live"
 	"fmt"
 	"time"
 
