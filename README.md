@@ -6,6 +6,11 @@ This software represents a Consumer service in golang that supports the followin
 
 **No Live clients have been implemented for this service, however dry clients are implemented and functional**
 
+To run the service in dry mode for 60 seconds, please execute the following
+```bash
+task build # build the service from the taskfile
+.\consumer.exe -duration=60 -mode=dry
+```
 # Key Features
 
 ## Clean Coding
